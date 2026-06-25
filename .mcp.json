@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "custom-website-editor": {
+      "type": "http",
+      "url": "https://www.elijahdesent.com/api/mcp"
+    }
+  }
+}
