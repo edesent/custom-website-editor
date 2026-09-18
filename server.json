@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.elijahdesent/custom-website-editor",
   "title": "Custom Website Editor",
-  "description": "Edit your church website in plain English — text, photos, pages, domains, hosting & analytics.",
+  "description": "Edit your church website in plain English — text, photos, pages, databases, domains & analytics.",
   "websiteUrl": "https://www.elijahdesent.com",
   "repository": {
     "url": "https://github.com/edesent/custom-website-editor",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
